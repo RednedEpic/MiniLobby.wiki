@@ -4,7 +4,7 @@ On this wiki page, you will find information on how to hook into the MiniLobby A
 ## Table of Contents
 
 ### Noteblock Tunes Lyrics
-1. How to add Lyrics
+1. How to add Lyrics to Songs
 
 ### Basic API Usage
 * [Hooking into the MiniLobby API](https://github.com/RednedEpic/MiniLobby/wiki/Hooking-into-the-MiniLobby-API)
