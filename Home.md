@@ -4,7 +4,7 @@ On this wiki page, you will find information on how to hook into the MiniLobby A
 ## Table of Contents
 
 ### Basic Usage
-* Hooking into the API
+* [Hooking into the MiniLobby API](https://github.com/RednedEpic/MiniLobby/wiki/Hooking-into-the-MiniLobby-API)
 * Gathering information from MiniLobby
 * Message Styling 
 * Creating your own Gadgets
