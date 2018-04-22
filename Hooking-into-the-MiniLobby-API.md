@@ -1,4 +1,4 @@
-Hooking into the MiniLobby API is easy. Instructions are listed below for different Java IDE programs.
+Hooking into the MiniLobby API is easy. Instructions are available for the IDE programs below. If your IDE program is not listed below, please create an [issue](https://github.com/RednedEpic/MiniLobby/issues/new) so it can be added.
 1. Eclipse
 2. IntelliJ IDEA
 3. NetBeans
