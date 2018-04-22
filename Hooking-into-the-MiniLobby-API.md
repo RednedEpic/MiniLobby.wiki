@@ -1,7 +1,7 @@
 Hooking into the MiniLobby API is easy. Instructions are available for the IDE programs below. If your IDE program is not listed below, please create an [issue](https://github.com/RednedEpic/MiniLobby/issues/new) so it can be added.
-1. Eclipse
-2. IntelliJ IDEA
-3. NetBeans
+1. [Eclipse](https://github.com/RednedEpic/MiniLobby/wiki/Hooking-into-the-MiniLobby-API#eclipse)
+2. [Intellij IDEA](https://github.com/RednedEpic/MiniLobby/wiki/Hooking-into-the-MiniLobby-API#intellij-idea)
+3. [NetBeans](https://github.com/RednedEpic/MiniLobby/wiki/Hooking-into-the-MiniLobby-API#netbeans)
 
 ## Eclipse
 1. Right-click your project in the **Package Explorer** and select **Build Path > Configure Build Path...**.
