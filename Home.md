@@ -15,6 +15,8 @@ On this wiki page, you will find information on how to hook into the MiniLobby A
 * Removing Gadgets or Particle Effects
 ### Advanced API Usage
 * Creating your own Cosmetic Category
+* Adding Cosmetics to Cosmetic Categories
+* Modifying the Cosmetic Menu
 * Utilizing Cosmetic Obtainment
 ### Misc
 * Having a little fun!
