@@ -15,5 +15,5 @@ _Advanced Usage:_
 * Utilizing Cosmetic Obtainment
 
 **Permissions**
-* Gadget Permissions
-* Effect Permissions
+* [Gadget Permissions](https://github.com/RednedEpic/MiniLobby/wiki/Gadget-Permissions)
+* [Effect Permissions](https://github.com/RednedEpic/MiniLobby/wiki/Effect-Permissions)
