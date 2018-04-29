@@ -1,0 +1,19 @@
+**MiniLobby API**
+
+_Basic Usage:_
+* Hooking into MiniLobby API
+* Gathering info from MiniLobby
+* Message styling
+* Creating your own Gadgets
+* Creating your own Effects
+* Removing Gadgets or Effects
+
+_Advanced Usage:_
+* Creating a Cosmetic Category
+* Creating custom Cosmetics
+* Modifying the Cosmetic Menu
+* Utilizing Cosmetic Obtainment
+
+**Permissions**
+* Gadget Permissions
+* Effect Permissions
