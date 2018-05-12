@@ -14,6 +14,9 @@ _Advanced Usage:_
 * Modifying the Cosmetic Menu
 * Utilizing Cosmetic Obtainment
 
+**Noteblock Tunes Lyrics**
+* [Adding Lyrics to Songs](https://github.com/RednedEpic/MiniLobby/wiki/How-to-add-Lyrics-to-Songs)
+
 **Permissions**
 * [Gadget Permissions](https://github.com/RednedEpic/MiniLobby/wiki/Gadget-Permissions)
 * [Effect Permissions](https://github.com/RednedEpic/MiniLobby/wiki/Effect-Permissions)
