@@ -4,7 +4,7 @@ Now that you have hooked into the MiniLobby API, you are able to gather all sort
 
 ## Table of Contents
 1. [Gathering configuration information](https://github.com/RednedEpic/MiniLobby/wiki/Gathering-information-from-MiniLobby#gathering-configuration-information)
-2. [Gathering cosmetics information](https://github.com/RednedEpic/MiniLobby/wiki/Gathering-information-from-MiniLobby#gathering-configuration-information)
+2. [Gathering cosmetics information](https://github.com/RednedEpic/MiniLobby/wiki/Gathering-information-from-MiniLobby#gathering-cosmetics-information)
 3. [Gathering song information](https://github.com/RednedEpic/MiniLobby/wiki/Gathering-information-from-MiniLobby#gathering-song-information)
 
 ## Gathering configuration information
