@@ -22,4 +22,6 @@ You are also able to get a **List** of all the registered cosmetic type through 
 
 
 ## Gathering song information
-Gathering song information is very similar to accessing **Gadget** or **Effect** information. Start off by writing `MiniLobby.getPlayer(player).getMusicManager()`. You can easily get information from this class such as: if a player is receiving a song, get the song(s) currently being played for the player, if the player has lyrics enabled, get their volume. You are also able to toggle lyrics, set the player volume, set the playing song(s), and stop the song(s) playing for the player.
+Gathering song information is very similar to accessing **Gadget** or **Effect** information. Start off by writing `MiniLobby.getPlayer(player).getMusicManager()`. You can easily get information from this class such as: if a player is receiving a song, get the song(s) currently being played for the player, if the player has lyrics enabled, get their volume. 
+
+You are also able to toggle lyrics, set the player volume, set the playing song(s), and stop the song(s) playing for the player.
