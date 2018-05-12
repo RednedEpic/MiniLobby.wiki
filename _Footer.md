@@ -1,1 +1,0 @@
-Copyright © 2018 MiniLobby, All Rights Reserved. 
