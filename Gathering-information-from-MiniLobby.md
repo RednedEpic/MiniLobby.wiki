@@ -7,3 +7,19 @@ Now that you have hooked into the MiniLobby API, you are able to gather all sort
 2. Gathering cosmetics information
 3. Gathering song information
 
+## Gathering configuration information
+You are easily able to access the MiniLobby configuration with `MiniLobby.getLobbyConfiguration()`. The configuration class contains all of the information inside the configuration. Within this lobby configuration class, you are also able to set different options if you please. An example is shown below:
+
+![Config Information Example](https://image.prntscr.com/image/hu8twnHKRdOlBfDTrUnyCA.png)
+
+## Gathering cosmetics information
+You can easily gather information about cosmetics per-player or just gather general information (ex: cosmetic name, cooldown, etc.). MiniLobby has its own system with gathering this information by creating an external player class called **MiniPlayer**. To get **MiniPlayer** from just the normal Bukkit **Player**, you can use `MiniPlayer.getPlayer(player)` and not only have access to cosmetic information but most everything that involves the player in MiniLobby. 
+
+To get information regarding cosmetics, type `MiniLobby.getPlayer(player).getGadgetManager()` to get the **Gadget** manager or type `MiniPlayer.getPlayer(player).getEffectManager()` to get the **Effect** manager. With this you can get or set either the players **Gadget** or **Effect**. 
+
+You are also able to get a **List** of all the registered cosmetic type through the cosmetic manager through a static method. You can use `EffectManager.getRegisteredEffects()` or `GadgetManager.getRegisteredGadgets()`. With this, you can cycle through the different cosmetics or add new cosmetics regarding the cosmetic type. You can read more information on how to add your own **Gadgets** [here](https://github.com/RednedEpic/MiniLobby/wiki/Creating-your-own-Gadgets) or **Effects** [here](https://github.com/RednedEpic/MiniLobby/wiki/Creating-your-own-Effects).
+
+
+
+## Gathering song information
+Gathering song information is very similar to accessing **Gadget** or **Effect** information. Start off by writing `MiniLobby.getPlayer(player).getMusicManager()`. You can easily get information from this class such as: if a player is receiving a song, get the song(s) currently being played for the player, if the player has lyrics enabled, get their volume. You are also able to toggle lyrics, set the player volume, set the playing song(s), and stop the song(s) playing for the player.
