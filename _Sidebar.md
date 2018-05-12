@@ -1,7 +1,7 @@
 **MiniLobby API**
 
 _Basic Usage:_
-* Hooking into the MiniLobby API
+* Hooking into MiniLobby API
 * Gathering info from MiniLobby
 * Message styling
 * Creating your own Gadgets
