@@ -1,4 +1,3 @@
-# MiniLobby Wiki
 On this wiki page, you will find information on how to hook into and utilize features of the MiniLobby API, how to create lyrics for Noteblock Tunes and the future development of MiniLobby. This wiki page is mainly created for those who look into hooking into the API but some additional information (lyrics, future updates, etc.) is present as well. It is suggested that if you are planning on hooking into the MiniLobby API, you have at least a basic knowledge of Java and basic knowledge in Bukkit/Spigot also.
 
 ## Minilobby API - Table of Contents
