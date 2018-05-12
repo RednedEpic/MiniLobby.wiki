@@ -8,16 +8,17 @@ On this wiki page, you will find information on how to hook into and utilize fea
 ### Basic API Usage
 * [Hooking into the MiniLobby API](https://github.com/RednedEpic/MiniLobby/wiki/Hooking-into-the-MiniLobby-API)
 * Gathering information from MiniLobby
-* Message Styling 
+* Message styling 
 * Creating your own Gadgets
-* Creating your own Particle Effects
-* Removing Gadgets or Particle Effects
+* Creating your own Effects
+* Removing Gadgets or Effects
 ### Advanced API Usage
 * Creating your own Cosmetic Category
 * Adding Cosmetics to Cosmetic Categories
 * Modifying the Cosmetic Menu
 * Utilizing Cosmetic Obtainment
 ### Misc
+* Utilizing the multi-server compatibility 
 * Having a little fun!
 
 ## Permissions
