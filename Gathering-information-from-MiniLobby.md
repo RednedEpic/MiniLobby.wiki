@@ -3,9 +3,9 @@
 Now that you have hooked into the MiniLobby API, you are able to gather all sorts of information about the plugin and what is going on inside of it. This tutorial will show you how to gather different types of information and use it in your own project.
 
 ## Table of Contents
-1. [Gathering configuration information](https://github.com/RednedEpic/MiniLobby/wiki/Gathering-information-from-MiniLobby#gathering-cosmetics-information)
-2. Gathering cosmetics information
-3. Gathering song information
+1. [Gathering configuration information](https://github.com/RednedEpic/MiniLobby/wiki/Gathering-information-from-MiniLobby#gathering-configuration-information)
+2. [Gathering cosmetics information](https://github.com/RednedEpic/MiniLobby/wiki/Gathering-information-from-MiniLobby#gathering-configuration-information)
+3. [Gathering song information](https://github.com/RednedEpic/MiniLobby/wiki/Gathering-information-from-MiniLobby#gathering-song-information)
 
 ## Gathering configuration information
 You are easily able to access the MiniLobby configuration with `MiniLobby.getLobbyConfiguration()`. The configuration class contains all of the information inside the configuration. Within this lobby configuration class, you are also able to set different options if you please. An example is shown below:
