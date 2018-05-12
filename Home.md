@@ -3,7 +3,7 @@ On this wiki page, you will find information on how to hook into and utilize fea
 ## Minilobby API - Table of Contents
 
 ### Noteblock Tunes Lyrics
-* [Adding Lyrics to Songs](https://github.com/RednedEpic/MiniLobby/wiki/How-to-add-Lyrics-to-Songs)
+* [Adding Lyrics to Songs](https://github.com/RednedEpic/MiniLobby/wiki/Adding-Lyrics-to-Songs)
 
 ### Basic API Usage
 * [Hooking into the MiniLobby API](https://github.com/RednedEpic/MiniLobby/wiki/Hooking-into-the-MiniLobby-API)
