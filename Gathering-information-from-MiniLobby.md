@@ -3,7 +3,7 @@
 Now that you have hooked into the MiniLobby API, you are able to gather all sorts of information about the plugin and what is going on inside of it. This tutorial will show you how to gather different types of information and use it in your own project.
 
 ## Table of Contents
-1. Gathering configuration information
+1. [Gathering configuration information](https://github.com/RednedEpic/MiniLobby/wiki/Gathering-information-from-MiniLobby#gathering-cosmetics-information)
 2. Gathering cosmetics information
 3. Gathering song information
 
