@@ -8,5 +8,4 @@
 | minilobby.effects.flame_helix | Access to Flame Helix effect |
 | minilobby.effects.flower_power | Access to Flower Power effect |
 | minilobby.effects.music_halo | Access to Music Halo effect |
-| minilobby.effects.pentagram | Access to Pentagram effect |
 | minilobby.effect.raincloud | Access to Raincloud effect|
